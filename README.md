@@ -1,17 +1,53 @@
-# webchamp_app
+# WebChamp — Business Messaging Application
 
-A new Flutter project.
+A Flutter business messaging client with account, contact, conversation and campaign-management interfaces backed by a configurable API.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Account login, switching, saved accounts and token-refresh workflows
+- Contact lists, groups, labels and CSV-import interface
+- Conversation UI with voice, media and call-related components
+- Campaign creation, messaging templates and bot-flow screens
+- Team, subscription, message-log and settings screens
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter · Dart · Provider · Riverpod · Dio · GoRouter · flutter_secure_storage · Agora RTC · media packages
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `^3.11.5`).
+- A supported device/emulator and the required platform development tools.
+- Use an authorized backend, review client configuration locally and supply only approved environment values. Do not put service tokens, customer data, internal URLs or credentials in documentation.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/webchamp_app.git
+cd webchamp_app
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/features/auth/`](lib/features/auth/)
+- [`lib/features/contacts/`](lib/features/contacts/)
+- [`lib/core/network/`](lib/core/network/)
+- [`lib/routes/app_routes.dart`](lib/routes/app_routes.dart)
+- [`lib/ui/screens/`](lib/ui/screens/)
+
+## Project status
+
+The repository contains mobile client workflows and integrations. Availability of messaging, campaign and call functionality depends on the authorized backend and service configuration; no live delivery or platform approval is asserted.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
